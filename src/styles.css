@@ -1,0 +1,224 @@
+:root{
+  --bg: #F8FAFC;
+  --card: #FFFFFF;
+  --text: #111827;
+  --muted: #6B7280;
+  --border: #E5E7EB;
+  --primary: #2563EB;
+  --primary2: #1D4ED8;
+  --shadow: 0 10px 30px rgba(0,0,0,.08);
+  --radius: 12px;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+*{ box-sizing: border-box; }
+body{
+  margin:0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a{ color: inherit; text-decoration: none; }
+button, input, select, textarea{ font: inherit; }
+
+.container{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.nav{
+  position: sticky;
+  top:0;
+  z-index:10;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner{
+  max-width: 1100px;
+  margin:0 auto;
+  padding: 14px 24px;
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand{
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: var(--primary);
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap: 16px;
+  color: var(--muted);
+}
+.nav-links a{ padding: 8px 10px; border-radius: 10px; }
+.nav-links a:hover{ background:#EEF2FF; color: var(--primary); }
+
+.pill{
+  display:inline-flex;
+  align-items:center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.hero{
+  padding: 56px 0 28px;
+  text-align:center;
+}
+.hero h1{
+  margin: 0 0 10px;
+  font-size: 48px;
+  line-height: 1.1;
+}
+.hero p{
+  margin: 0 auto 24px;
+  max-width: 720px;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.btn-row{
+  display:flex;
+  justify-content:center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn{
+  height: 46px;
+  padding: 0 18px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  cursor:pointer;
+}
+.btn-primary{
+  border-color: transparent;
+  background: var(--primary);
+  color: white;
+  box-shadow: var(--shadow);
+}
+.btn-primary:hover{ background: var(--primary2); }
+.btn-outline{
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  background: white;
+}
+.btn-outline:hover{ background:#EFF6FF; }
+
+.grid{
+  display:grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 18px;
+}
+@media (max-width: 900px){
+  .grid{ grid-template-columns: 1fr; }
+}
+
+.card{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card-pad{ padding: 18px; }
+
+.section-title{
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.form{
+  display:grid;
+  gap: 12px;
+}
+.label{
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.field input, .field select, .field textarea{
+  width: 100%;
+  border: 1px solid #D1D5DB;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: white;
+}
+.field textarea{ min-height: 100px; resize: vertical; }
+
+.row{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.table{
+  width: 100%;
+  border-collapse: collapse;
+  overflow:hidden;
+  border-radius: 12px;
+}
+.table th, .table td{
+  text-align:left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.table th{ color: var(--muted); font-weight: 800; background:#F9FAFB; }
+.table tr:last-child td{ border-bottom:none; }
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.badge-open{ background:#FEF3C7; color:#92400E; }
+.badge-progress{ background:#DBEAFE; color:#1E40AF; }
+.badge-resolved{ background:#DCFCE7; color:#166534; }
+
+.link-btn{
+  border: 1px solid var(--border);
+  background: white;
+  padding: 7px 10px;
+  border-radius: 10px;
+  cursor:pointer;
+}
+.link-btn:hover{ background:#F3F4F6; }
+
+.two-col{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+@media (max-width: 900px){
+  .two-col{ grid-template-columns: 1fr; }
+}
+
+.notice{
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer{
+  margin-top: 22px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  padding: 16px 0 0;
+  text-align:center;
+  font-size: 13px;
+}
